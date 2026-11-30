@@ -2,9 +2,9 @@ name: Daily Tech Digest to Slack
 
 on:
   schedule:
-    # 01:00 UTC = 08:00 Asia/Jakarta (UTC+7). GitHub cron is ALWAYS UTC —
-    # if you move timezones, recompute this offset, don't just paste "8 * * *".
-    - cron: "0 1 * * *"
+    # 22:00 UTC = 05:00 Asia/Jakarta (UTC+7). GitHub cron is ALWAYS UTC —
+    # if you move timezones, recompute this offset, don't just paste "5 * * *".
+    - cron: "0 22 * * *"
   workflow_dispatch: {}   # adds a manual "Run workflow" button for testing
 
 permissions:
